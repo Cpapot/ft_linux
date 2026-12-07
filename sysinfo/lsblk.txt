@@ -1,0 +1,6 @@
+NAME    SIZE FSTYPE MOUNTPOINT
+sda      20G        
+├─sda1  500M        /boot
+├─sda2    2G        [SWAP]
+└─sda3 17.5G        /
+sr0    1024M        
